@@ -58,7 +58,7 @@ session yourself? Use the explicit engine: `from pyfsda import FsdaEngine; eng =
 `table`/`timetable` outputs back as a `pandas.DataFrame` (row/column labels preserved as the index and
 columns), and pass a `pandas.DataFrame` argument to send a MATLAB `table` in — e.g. a labeled
 contingency table straight into `corrNominal` or a table containing summary statistics into `grpstatsFS`. 
-Output stuctures containing tables are also converted to Pandas' dataframes. Max nesting of tables is 2 
+Output structures containing tables are also converted to Pandas' dataframes. Max nesting of tables is 2 
 levels. Pandas is optional and lazily imported; the default
 return is still the neutral dict, so the shared engine and the R/Julia surfaces are unchanged.
 
@@ -365,7 +365,7 @@ Rscript code/mahalFS/check_mahalFS_r.R
 │       └── .github/workflows/  ← build + tests (self-hosted MATLAB) + PyPI trusted publishing
 ├── specs/
 │   ├── TEMPLATE.md
-│   └── 001-*.md … 018-*.md      ← one spec per unit of work (Contract + Design + Tasks)
+│   └── 001-*.md … 024-*.md      ← one spec per unit of work (Contract + Design + Tasks)
 └── code/                        ← the research prototype (how the bridge is built)
     ├── fsda_engine/            ← the generic engine (the pyfsda engine was distilled from here)
     │   ├── engine.py / engine.jl / engine.R
